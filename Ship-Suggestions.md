@@ -1,4 +1,4 @@
-*You can edit this page with more ideas*
+*You can edit this page with your ideas!*
 
 ## Ships
 
