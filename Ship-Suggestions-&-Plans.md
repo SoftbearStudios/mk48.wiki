@@ -56,7 +56,7 @@ Suggested by JDUBNUKE:
 - [ ] Yamato
 
 Suggested by Ice Ninja:
-- [ ] Oil harvesting ship (eco focus)
+- [x] Oil harvesting ship (eco focus)
 
 Suggested by Potato:
 - [ ] Iowa
