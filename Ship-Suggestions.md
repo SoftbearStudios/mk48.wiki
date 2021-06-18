@@ -40,7 +40,7 @@ Suggested by Capt Essex:
 
 Suggested by BB TRIPZ:
 - [ ] Enterprise
-- [ ] HMS Hood (also suggested by 1 other player)
+- [ ] HMS Hood
 - [ ] HMS King George V
 - [ ] Sharnhorst
 
@@ -67,6 +67,10 @@ Suggested by Dogg:
 
 Suggested by Swbaert6:
 - [ ] [Delaware](https://en.wikipedia.org/wiki/Delaware-class_battleship)
+
+Suggested by BISMARCK:
+- [ ] HMS Hood
+- [ ] [Forward](https://en.wikipedia.org/wiki/Forward-class_cruiser)
 
 ## Land vehicles
 
