@@ -40,7 +40,7 @@ Suggested by Capt Essex:
 
 Suggested by BB TRIPZ:
 - [ ] Enterprise
-- [ ] HMS Hood
+- [ ] HMS Hood (also suggested by 1 other player)
 - [ ] HMS King George V
 - [ ] Sharnhorst
 
