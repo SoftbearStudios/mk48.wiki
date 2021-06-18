@@ -71,6 +71,7 @@ Suggested by Swbaert6:
 Suggested by BISMARCK:
 - [ ] HMS Hood
 - [ ] [Forward](https://en.wikipedia.org/wiki/Forward-class_cruiser)
+- [ ] [Gerald R. Ford](https://en.wikipedia.org/wiki/Gerald_R._Ford-class_aircraft_carrier)
 
 ## Land vehicles
 
