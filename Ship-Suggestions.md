@@ -24,6 +24,7 @@ Suggested by Ranger Falcon:
 - [ ] Independence
 - [x] Kolkata
 - [ ] Iowa (modernized)
+- [ ] [Gerald R. Ford](https://en.wikipedia.org/wiki/Gerald_R._Ford-class_aircraft_carrier)
 
 Suggested by MuffinMan:
 - [ ] HMS Dreadnought
