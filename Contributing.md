@@ -3,7 +3,7 @@ The Mk48 project is divided into several parts:
 The [assets](https://github.com/SoftbearStudios/mk48/tree/main/assets) which are modeled and rendered in [Blender](https://www.blender.org).
 * All models were created by [@finnbear](https://github.com/finnbear). Ask him if you have questions.
 ***
-The [client](https://github.com/SoftbearStudios/mk48/tree/main/client) which is written in [Svelte](https://github.com/sveltejs/svelte) and [Rust](https://www.rust-lang.org/) compiled to [WebAssembly](https://webassembly.org/).
+The [client](https://github.com/SoftbearStudios/mk48/tree/main/client) which is written in [Yew](https://yew.rs/) and [Rust](https://www.rust-lang.org/) compiled to [WebAssembly](https://webassembly.org/).
 * Follow the same style of formatting currently present (and run `cargo fmt`).
 * Most of it was created by [@finnbear](https://github.com/finnbear). Ask him if you have questions.
 ***
